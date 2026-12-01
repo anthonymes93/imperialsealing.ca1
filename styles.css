@@ -52,5 +52,5 @@ html,body{overflow-x:clip}.light .section-head h2 em,.light h2 em{color:#80632c}
 }
 
 /* Our goal: keep dark text readable over the original driveway photograph. */
-.goal-background{background:linear-gradient(90deg,rgba(243,240,233,.97) 0%,rgba(243,240,233,.93) 58%,rgba(243,240,233,.68) 100%),url("/images/imgi_15_i-phone-pics-260-640x480_c.jpg") center center/cover no-repeat;}
-@media(max-width:768px){.goal-background{background-image:linear-gradient(rgba(243,240,233,.91),rgba(243,240,233,.91)),url("/images/imgi_15_i-phone-pics-260-640x480_c.jpg");}}
+.goal-background{background:linear-gradient(90deg,rgba(243,240,233,.86) 0%,rgba(243,240,233,.76) 58%,rgba(243,240,233,.18) 100%),url("/images/imgi_15_i-phone-pics-260-640x480_c.jpg") center center/cover no-repeat;}
+@media(max-width:768px){.goal-background{background-image:linear-gradient(rgba(243,240,233,.76),rgba(243,240,233,.76)),url("/images/imgi_15_i-phone-pics-260-640x480_c.jpg");}}
